@@ -19,6 +19,8 @@ draft: false
 
 Comprendre les enjeux, mesurer les impacts et interroger nos choix de société.
 
+[Petit teaser de la conférence](https://www.youtube.com/watch?v=l_eGDQVjgC0 "📺")
+
 Le Festiplanète organise une table ronde autour du sujet brûlant de l’intelligence artificielle et des data centers.
 
 Les intervenant·es :
