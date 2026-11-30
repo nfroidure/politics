@@ -3,7 +3,8 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/2waq3t9l1wf0c.css","style"]
 :HL["https://nicolasfroidure.fr/illustrations/mairie-douai.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/farcebook.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/rassemblement-palestine-douai.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"discours-pour-la-justice-et-l-etat-de-droit","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"RDhrm5Hxg0jByB7s5DR-y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -6,9 +6,16 @@
     <description>Découvrez le blog d&apos;un militant écologiste de Douai.</description>
     <link>https://nicolasfroidure.fr/blog</link>
     <atom:link href="https://nicolasfroidure.fr/blog.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 08 Nov 2026 12:30:00 GMT</lastBuildDate>
-    <pubDate>Wed, 25 Nov 2026 20:52:32 GMT</pubDate>
+    <lastBuildDate>Sat, 28 Nov 2026 12:30:00 GMT</lastBuildDate>
+    <pubDate>Mon, 30 Nov 2026 08:17:42 GMT</pubDate>
     <ttl>1800</ttl>
+      <item>
+        <guid isPermaLink="true">https://nicolasfroidure.fr/blog/discours-journee-de-solidarite-avec-le-peuple-palestinien</guid>
+        <title>Discours : Journée de solidarité avec le peuple palestinien</title>
+        <description>Intervention prononcée lors de la Journée internationale de solidarité avec le peuple palestinien.</description>
+        <link>https://nicolasfroidure.fr/blog/discours-journee-de-solidarite-avec-le-peuple-palestinien</link>
+        <pubDate>Sat, 28 Nov 2026 12:30:00 GMT</pubDate>
+      </item>
       <item>
         <guid isPermaLink="true">https://nicolasfroidure.fr/blog/petition-contre-cnews-1-million-de-signatures-et-apres</guid>
         <title>Pétition contre CNews : 1 million de signatures, et après ?</title>

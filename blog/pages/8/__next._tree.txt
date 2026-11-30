@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/logo-nupes.svg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/reunion-rn.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/photo-scarpe.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/farcebook.jpg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/big-money.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/primaire-populaire.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/terminal-linux.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/avenir-automobile.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"8","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"RDhrm5Hxg0jByB7s5DR-y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

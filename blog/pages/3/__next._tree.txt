@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/hotel-mirabeau.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/parti-socialiste-olivier-faure.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/patinoire-ecume-des-jours.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/budget-participatif-douai.png","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/nouveau-front-populaire.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/centrale-hornaing.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/collage-affiche-marie-toussaint.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/zac-barrois-plan.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"3","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"RDhrm5Hxg0jByB7s5DR-y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
