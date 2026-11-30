@@ -60,6 +60,7 @@ Entrée Gratuite, [réservation sur Hello Asso](https://www.helloasso.com/associ
 
 ## Quelques chiffres
 
-Data centers implantés en France : 355
-Projets en hauts de France : 20
-Projet dans le Douaisis : 1
+- Data centers implantés en France : 355
+- Projets en France : 80
+- Projets dans les Hauts-de-France : 20
+- Projet dans le Douaisis : 1

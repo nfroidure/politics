@@ -47,7 +47,7 @@ L’impact carbone ne sera pas en reste puisque des centres de données sont ali
 
 Cette explosion entre en concurrence avec la stratégie nationale d’électrification des usages, notamment, pour les véhicules électriques, l’industrie lourde, le chauffage et la climatisation de l’habitat etc. Ce sont tous les efforts menés pour la transition écologique qui sont aujourd’hui fragilisés.
 
-Rien que pour le data center de Brebières, l’avis de la mission régionale environnementale parle d’une consommation électrique équivalente à celle de 5 à 10 % des foyers des Hauts-de-France. Pour un seul data-center, quand une vingtaine sont actuellement en projet en France.
+Rien que pour le data center de Brebières, l’avis de la mission régionale environnementale parle d’une consommation électrique équivalente à celle de 5 à 10 % des foyers des Hauts-de-France. Pour un seul data-center, quand une vingtaine sont actuellement en projet dans les Hauts-de-France.
 
 ## Une pollution à proximité non négligeable
 
