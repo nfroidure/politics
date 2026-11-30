@@ -3,8 +3,7 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/2waq3t9l1wf0c.css","style"]
 :HL["https://nicolasfroidure.fr/illustrations/terminal-linux.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/codeurs.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/euratech-mise-a-jour-windows.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"pour-une-region-actrice-d-un-numerique-humain","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uXUD3xDcUMlIyxOW0dsat","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/terminal-linux.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/formation-conseil-quartier.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/guitare-et-ampli.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/affiche-municipales-brunemont.jpg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/entree-lambres-lez-douai.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/stop-pub.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/voirie-raquet-1.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/formation-conseil-de-quartier.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"5","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uXUD3xDcUMlIyxOW0dsat","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

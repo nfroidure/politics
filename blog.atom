@@ -6,7 +6,18 @@
   <subtitle>Découvrez le blog d&apos;un militant écologiste de Douai.</subtitle>
   <link href="https://nicolasfroidure.fr/blog.atom" rel="self" type="application/atom+xml" />
   <link href="https://nicolasfroidure.fr/blog" rel="alternate" type="text/html" />
-  <updated>2026-11-28T12:30:00.000Z</updated>
+  <updated>2026-11-30T18:30:00.000Z</updated>
+  <entry>
+    <id>https://nicolasfroidure.fr/blog/intelligence-artificielle-degats-bien-reels</id>
+    <title>Intelligence artificielle, dégâts bien réels</title>
+    <link href="https://nicolasfroidure.fr/blog/intelligence-artificielle-degats-bien-reels" rel="alternate" type="text/html" />
+    <updated>2026-11-30T18:30:00.000Z</updated>
+    <published>2026-11-30T18:30:00.000Z</published>
+    <summary>L’arrivée de l’Intelligence Artificielle générative provoque un bouleversement sans précédent de notre société. Inventaire et perspectives.</summary>
+    <author>
+      <name>Nicolas Froidure</name>
+    </author>
+  </entry>
   <entry>
     <id>https://nicolasfroidure.fr/blog/discours-journee-de-solidarite-avec-le-peuple-palestinien</id>
     <title>Discours : Journée de solidarité avec le peuple palestinien</title>

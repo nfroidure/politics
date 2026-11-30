@@ -2,4 +2,4 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"c","k":"biographie","s":["agenda","blog","faq","mentions-legales"]},"h":96,"c":"$Q2"}]]
-0:{"b":"SnxQVsVGf-Va_C4nXndWD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"uXUD3xDcUMlIyxOW0dsat","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
