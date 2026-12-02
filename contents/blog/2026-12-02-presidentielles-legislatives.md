@@ -14,6 +14,8 @@ illustration:
   alt: "Pancarte avec une message « inaction interdite »"
 ---
 
+# Présidentielles et législatives 2027 chez les Écologistes
+
 La forte activité locale (marche pour le climat, braderie, jus de pomme des écologistes, manifestations lycéennes, mouvements sociaux, lutte contre les data-centers…) ne m’a pas permis de me pencher sérieusement sur les présidentielles. Maintenant, le calendrier m’y oblige.
 
 En effet, un vote des adhérent·es va avoir lieu entre le 10 et le 13 décembre pour décider si oui ou non notre mouvement rejoint celui de la France Insoumise derrière la candidature de Jean-Luc Mélenchon.
