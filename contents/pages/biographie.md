@@ -9,11 +9,11 @@ draft: false
 
 Parler de soi n’est jamais un exercice facile, mais c’est un passage obligé lorsque l’on souhaite représenter les citoyen·nes d’un territoire ou d’une tendance politique. C’est mon cas, et à ce titre, je me prête à cet exercice de bon cœur.
 
-Je me présente, Nicolas Froidure, 42 ans, pacsé depuis 17 ans et père de deux filles et un garçon (12, 14 et 16 ans). Je vis à Douai, dans une jolie petite rue du quartier du Faubourg de Cambrai à Douai.
+Je me présente, Nicolas Froidure, 42 ans, pacsé depuis 17 ans et père de deux filles et un garçon (12, 14 et 16 ans). Je vis à Douai, dans une jolie petite rue du quartier du Faubourg de Cambrai à Douai.
 
 J’exerce en qualité de responsable technique à Lille dans le secteur du numérique où j’ai contribué au succès de plusieurs startups dans des domaines aussi variés que le merchandising, la météo agricole, l’industrie ou encore le streaming audio.
 
-Je suis également un bon manuel, j’ai rénové la maison, que ma compagne et moi avons acquise il y a maintenant 7 ans, avec l’aide de quelques ami·es (que je remercie encore ici 💪). J’aime également travailler au potager, même si, ces derniers temps, mes activités politiques m’en ont quelque peu détourné.
+Je suis également un bon manuel, j’ai rénové la maison, que ma compagne et moi avons acquise il y a maintenant 7 ans, avec l’aide de quelques ami·es (que je remercie encore ici 💪). J’aime également travailler au potager, même si, ces derniers temps, mes activités politiques m’en ont quelque peu détourné.
 
 ## Origine et Enfance
 
@@ -55,11 +55,11 @@ Obtenir un premier emploi sans diplôme ni expérience n’est pas une mince aff
 
 J’ai commencé à chercher du travail en informatique suite à la rencontre de ma compagne qui me voyant programmer le week-end me demanda pourquoi je ne cherchais pas de travail dans ce secteur.
 
-En effet, l’informatique était une passion dévorante, j’y passais parfois des journées entières depuis l’âge de 11 ans quand j’ai utilisé un ordinateur pour la première fois.
+En effet, l’informatique était une passion dévorante, j’y passais parfois des journées entières depuis l’âge de 11 ans quand j’ai utilisé un ordinateur pour la première fois.
 
 Je faisais des sites Internet et des programmes à mes heures perdues, pourquoi ne pas les faire contre rémunération ? Malheureusement (ou heureusement ?), je n’ai trouvé aucune entreprise pour recruter un développeur qui n’avait pas de diplôme.
 
-J’ai donc créé en 2006 ma propre société de développement de sites Internet. L’absence totale de réseau et de visibilité m’a valut des débuts difficiles mais au final, j’ai vécu de cette activité pendant 7 ans. Passant de webmestre à développeur d’application web accessibles à toutes et tous et engagé dans le logiciel libre.
+J’ai donc créé en 2006 ma propre société de développement de sites Internet. L’absence totale de réseau et de visibilité m’a valut des débuts difficiles mais au final, j’ai vécu de cette activité pendant 10 ans. Passant de webmestre à développeur d’application web accessibles à toutes et tous et engagé dans le logiciel libre.
 
 Avec plusieurs amis nous avons créé un cercle de programmeurs/euses nommé ["ChtiJS"](https://chtijs.francejs.org/) qui nous a permis de mettre en avant une technologie aujourd’hui largement utilisée dans le milieu du web. Peu de temps après, nous fîmes, en national, la même démarche avec [FranceJS](http://francejs.org/).
 
@@ -67,9 +67,9 @@ Suite à cela, j’ai été sollicité pour écrire un livre technique ([Javascr
 
 J’ai eu la chance de participer à la fondation de plusieurs startups qui ont connu un succès international, de parfaire mon anglais en voyageant à Londres régulièrement…
 
-Je donne, enfin, des cours dans une école d’ingénieur·es sur une thématique qui m’est chère : le GreenIT (où comment créer des services informatiques à faible consommation énergétique/en matières premières).
+Je donne, enfin, des cours dans un IUT (et une école d’ingénieur·es auparavant) sur une thématique qui m’est chère : le GreenIT (où comment créer des services informatiques à faible consommation énergétique/en matières premières).
 
-C’est [ce parcours](https://www.linkedin.com/in/nfroidure/), un peu particulier, mais couronné de petites victoires qui aujourd’hui me permet de travailler à 80% et de consacrer du temps à œuvrer au changement de notre société.
+C’est [ce parcours](https://www.linkedin.com/in/nfroidure/), un peu particulier, mais couronné de petites victoires qui m’ont permises de travailler un temps à 80% et de consacrer du temps à œuvrer au changement de notre société.
 
 ## Prise de conscience écologique
 
@@ -91,28 +91,28 @@ D’abord, rejet de "l’américanisation", puis de la société de consommation
 
 À cela, s’est ajouté, la découverte du pic pétrolier, la prise de conscience de la finitude des ressources planétaires et le triste spectacle du fossé grandissant entre pays riches et pays pauvres, entre citoyen·nes riches et citoyen·nes pauvres (la mixité des milieux ruraux aidant à en prendre pleine conscience).
 
-Comment, dès lors, ne pas considérer notre mode de vie comme un formidable gâchis ? Un quête du plus sans le moindre sens.
+Comment, dès lors, ne pas considérer notre mode de vie comme un formidable gâchis ? Une quête du plus sans le moindre sens.
 
 Paradoxalement, avec ma compagne, nous avons conçu trois enfants. J’ai toujours voulu avoir des enfants aussi loin que je me souvienne d’avoir pensé à cette éventualité. Cette volonté n’a jamais faibli.
 
-C’est une lueur d’espoir, une conviction que notre société peut se transformer, que de l’Humanité, peut surgir aussi le meilleur. Mais ce meilleur, il va falloir aller le chercher, en être acteur. D’où mon engagement politique qui a commencé par une "simple" adhésion à EÉLV.
+C’est une lueur d’espoir, une conviction que notre société peut se transformer, que de l’Humanité, peut surgir aussi le meilleur. Mais ce meilleur, il va falloir aller le chercher, en être acteur. D’où mon engagement politique qui a commencé par une "simple" adhésion à EÉLV (aujourd’hui Les Écologistes).
 
 ## Engagement politique
 
-C’est au terme de cette lente mais sûre progression vers la conviction que l’écologie était le remède que j’ai finalement, après une période "toustes pourries", décidé que l’avenir de notre société était également entre mes mains.
+C’est au terme de cette lente mais sûre progression vers la conviction que l’écologie était le remède que j’ai finalement, après une période « toustes pourries », décidé que l’avenir de notre société était également entre mes mains.
 
-Les revendications des gilets jaunes ont agit comme un électrochoc. Le malaise dont elles et ils ont pu témoigner et dont j’ai, un temps, partagé les causes et la violence répressive sans aucune tentative de dialogue m’ont littéralement révulsé.
+Les revendications des gilets jaunes ont agit comme un électrochoc. Le malaise dont elles et ils ont pu témoigner et dont j’ai, un temps, partagé les causes ont permis une prise de conscience. Et la violence répressive sans aucune tentative de dialogue m’ont littéralement révulsé.
 
 J’ai donc décidé d’agir là où c’est de mise en démocratie : au travers des urnes par mon engagement en faveur de l’écologie politique.
 
 Deux piliers à ce dernier :
 
 - léguer à mes enfants une Terre habitable,
-- agir pour celles et ceux qui n’en ont pas la possibilité
+- agir pour celles et ceux qui n’en ont pas la possibilité.
 
 En effet, je jouis maintenant d’un confort financier, je n’ai pas démérité, je pense, mais quel sens aurait ma vie si je ne faisais que consommer les fruits de mon labeur, en vase clos, hermétique à notre destin commun ?
 
-J’ai donc participé à la campagne des européennes de 2019, à la campagne municipale de Douai en 2020 puis, en tant que co-directeur de campagne, aux départementales 2021 pour le canton de Douai avec le binôme Katia Bittner et Frédéric Chéreau mais aussi aux élections régionales pour la liste de Karima Delli. Face à des campagnes aux moyens gigantesques, nous avons, avec peu de moyens, tenu la dragée haute aux barons locaux.
+J’ai donc participé à la campagne des européennes de 2019, à la campagne municipale de Douai en 2020 puis, en tant que co-directeur de campagne, aux départementales 2021 pour le canton de Douai avec le binôme Katia Bittner et Frédéric Chéreau mais aussi aux élections régionales pour la liste de Karima Delli. Plus récemment, nous avons fait campagne pour Douai Collectif que nous avons créé de toutes pièces. Face à des campagnes aux moyens gigantesques, nous avons, avec peu de moyens, tenu la dragée haute aux barons locaux.
 
 Le combat ne fait que commencer et jamais plus je ne me mettrai en retrait de la vie politique. J’ai pris le temps de vous livrer ces détails pour expliquer pourquoi j’estime, de par mon expérience, mon engagement et mon état d’esprit, pouvoir représenter efficacement et durablement l’écologie politique dans le Douaisis.
 
@@ -122,4 +122,4 @@ C’est ainsi qu’il faudra compter sur ma présence pour toujours défendre un
 
 Sur mon blog, je m’efforcerai de vous exposer mes positions sur les divers sujets de société qui seront peut-être, demain, si vous me témoignez votre confiance, des sujets que j’aurais à trancher au sein de l’appareil démocratique de notre pays.
 
-Je suis bien-sûr disponible pour échanger avec chacun·e d’entre vous et venir à votre rencontre, [il suffit de m’écrire](mailto:nicolas.froidure@gmail.com) !
+Je suis bien-sûr disponible pour échanger avec chacun·e d’entre vous et venir à votre rencontre, [il suffit de m’écrire](mailto:nicolas.froidure@gmail.com). Et pour suivre mon actualité de vous [abonner à ma lettre d’information](mailto:nicolas.froidure@gmail.com?subject=Abonnement&body=Je%20souhaite%20m%E2%80%99abonner%20%C3%A0%20la%20lettre%20d%E2%80%99information.)
