@@ -6,9 +6,16 @@
     <description>Découvrez le blog d&apos;un militant écologiste de Douai.</description>
     <link>https://nicolasfroidure.fr/blog</link>
     <atom:link href="https://nicolasfroidure.fr/blog.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Mon, 30 Nov 2026 18:30:00 GMT</lastBuildDate>
-    <pubDate>Mon, 30 Nov 2026 22:16:06 GMT</pubDate>
+    <lastBuildDate>Wed, 02 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <pubDate>Wed, 02 Dec 2026 16:57:55 GMT</pubDate>
     <ttl>1800</ttl>
+      <item>
+        <guid isPermaLink="true">https://nicolasfroidure.fr/blog/presidentielles-et-legislatives-2027-chez-les-ecologistes</guid>
+        <title>Présidentielles et législatives 2027 chez les Écologistes</title>
+        <description>Analyse de l’historique, des enjeux des présidentielles et des législatives pour les Écologistes et propositions.</description>
+        <link>https://nicolasfroidure.fr/blog/presidentielles-et-legislatives-2027-chez-les-ecologistes</link>
+        <pubDate>Wed, 02 Dec 2026 16:00:00 GMT</pubDate>
+      </item>
       <item>
         <guid isPermaLink="true">https://nicolasfroidure.fr/blog/intelligence-artificielle-degats-bien-reels</guid>
         <title>Intelligence artificielle, dégâts bien réels</title>

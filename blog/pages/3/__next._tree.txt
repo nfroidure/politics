@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/transport-gratuit-pub.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/poste-de-transformation-danger-de-mort.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/hotel-mirabeau.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/parti-socialiste-olivier-faure.jpg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/gandalf-you-shall-not-pass-meme.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/rassemblement-pour-la-paix-septembre-2024-douai-intervention-nicolas-froidure.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/nouveau-front-populaire.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/centrale-hornaing.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"3","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"pFXNdhnHqgJqPPlM4DrC1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hwhyfE5yKw2c5zJPAcAMA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

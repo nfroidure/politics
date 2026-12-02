@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/creche-antoinette-dumont.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/cours-greenit-enigma-school.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/mirlitons-de-la-foire-de-saint-cloud.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/douai-quartier-barlet-centre.svg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/terrain-football-stade-demeny.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/zac-a-vendre.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/terminal-linux.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/greenwashing.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"10","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"pFXNdhnHqgJqPPlM4DrC1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hwhyfE5yKw2c5zJPAcAMA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

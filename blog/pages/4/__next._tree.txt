@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/centrale-hornaing.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/collage-affiche-marie-toussaint.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/zac-barrois-plan.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/skinhead-lecluse.jpg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/terrain-hockey-demeny-arrose.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/panneau-biache-saint-vaast.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/livres-jacques-vernier.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/lambres-lez-douai-echangeur-envision-renault.png","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"4","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"pFXNdhnHqgJqPPlM4DrC1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hwhyfE5yKw2c5zJPAcAMA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
