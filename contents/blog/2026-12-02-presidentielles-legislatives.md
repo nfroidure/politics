@@ -51,7 +51,7 @@ Cependant, pour moi, les trois options acceptables étaient :
 
 Il n’a jamais été et il ne sera jamais question de conclure un accord, selon moi, avec Raphaël Glucksmann, qui, dans sa ligne social-démocrate, n’est perçu par beaucoup de Françaises et de Français que comme une continuation du macronisme. Pour ma part, ce ne serait que reculer pour mieux sauter, face au risque RN avec 5 ans de demi-mesures supplémentaires.
 
-Ceci entre en cohérence avec l’avis que j’ai aujourd’hui en local de la ligne poursuivie par le Parti Socialiste et le Parti Communiste à la ville de Douai, mais également à Douaisis Agglo, où des décisions comme l’[artificialisation de la Brayelle](./la-brayelle-en-danger-un-collectif-en-alerte) ne suscitent aucun débat.
+Ceci entre en cohérence avec l’avis que j’ai aujourd’hui en local sur la ligne poursuivie par le Parti Socialiste et le Parti Communiste à la ville de Douai, mais également à Douaisis Agglo, où des décisions comme l’[artificialisation de la Brayelle](./la-brayelle-en-danger-un-collectif-en-alerte) ne suscitent aucun débat.
 
 Ceci dit, je n’ai pas encore tranché sur le vote que je porterai. Je me donne le temps de la réflexion, le temps de l’écoute de mes camarades, et surtout le temps de connaître la manière dont les fruits de cet accord seront répartis au sein du mouvement. Je ne donnerai aucune consigne de vote.
 
@@ -103,7 +103,7 @@ Servant les multinationales, servant les logiques financières, servant la métr
 
 ## Mes propositions : défendre les circonscriptions de combat
 
-Bien sûr, dans le Douaisis et dans les autres territoires servants, il n’y a pas de circonscription dites « gagnables » sur lesquelles se rueront tous les cadres de notre parti.
+Bien sûr, dans le Douaisis et dans les autres territoires servants, il n’y a pas de circonscriptions dites « gagnables » sur lesquelles se rueront tous les cadres de notre parti.
 
 Mais je l’espère, parmi ces 95 circonscriptions, il n’y aura pas que des circonscriptions gagnables. Il y aura aussi des circonscriptions de combat. Des circonscriptions pour porter un message, des circonscriptions pour élargir la fenêtre d’Overton, des circonscriptions pour gagner les prochaines élections, et pourquoi pas même, puisque l’écologie a tant de sens sur ces territoires meurtris, renforcer le poids des écologistes à l’Assemblée nationale grâce à nos combats, pas uniquement par des accords d’appareils.
 

@@ -93,7 +93,7 @@ Le fait est qu’il est probable que ce soit déjà le cas. Ceci dit, j’ai tra
 
 ---
 
-## note rétrospective du 15/11/2026
+## Note rétrospective du 15/11/2026
 
 La commission chargée de statuer sur la pétition a décidé de la classer et d’éviter le débat à l’Assemblée Nationale. Parmi les député·es ayant voté contre le débat, Thierry Tesson, le député RN de la 17ème circonscription du Nord (incluant Douai).
 

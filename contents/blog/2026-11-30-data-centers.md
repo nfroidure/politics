@@ -9,8 +9,8 @@ tags:
   - Data-Centers
   - Intelligence Artificielle
 illustration:
-  url: "/public/illustrations/terminal-linux.png"
-  alt: "Capture d’écran d’un terminal Linux"
+  url: "/public/illustrations/collectif-inter-data-centers-hdf.jpg"
+  alt: "Photographie de groupe prise à la fin de la réunion"
 ---
 
 # Intelligence artificielle, dégâts bien réels
@@ -142,3 +142,17 @@ Et pour terminer, l’arrivée de l’IA, dans un monde fait de compétition de 
 J’y vois une forme d’opportunité de remise en question bien plus large que le numérique seul. L’IA n’est qu’un révélateur d’un dysfonctionnement plus profond de notre société. En rendant visibles et brutales les contradictions du système (accaparement, énergie, travail), elle suscite une mobilisation citoyenne forte qui peut servir de levier démocratique.
 
 C’est pourquoi un moratoire conçu comme un temps d’arrêt conscient pour choisir collectivement nos usages a du sens au regard des enjeux climatiques et de biodiversité qui, eux, sont irréversibles à l’échelle géologique.
+
+---
+
+## Note rétrospective du 06/12/2026
+
+Hier, tous les collectifs des Hauts-de-France se sont réunis à Noyelles-sous-Bellone pour former l’inter-collectifs de lutte contre les data centers.
+
+Nous avons appelé à un moratoire sur la construction de data centers en Hauts-de-France et à une convention citoyenne (signer, à cet effet [la pétition du CESE](https://petitions.lecese.fr/initiatives/i-821)).
+
+Vous pouvez aussi retrouver ci-dessous la captation audio de la table ronde organisée par le Festiplanète et Radio Scarpe Sensée.
+
+[Émission de Radio Scarpe Sensée du 1er décembre 2026 : data-centers et IA quels enjeux ?](https://radioscarpesensee.com/index/wp-content/uploads/audio/PUCE-A-LOREILLE-261207-Enjeux-sanitaires-et-environnementaux-face-aux-19-Data-Center-prevus-en-Hauts-de-France.mp3 "🎧 Écouter l’émission’")
+
+![Photographie de groupe prise à la fin de la réunion](/public/illustrations/collectif-inter-data-centers-hdf.jpg)
