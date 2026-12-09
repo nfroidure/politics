@@ -6,9 +6,16 @@
     <description>Découvrez les évènements militants importants du Douaisis.</description>
     <link>https://nicolasfroidure.fr/agenda</link>
     <atom:link href="https://nicolasfroidure.fr/agenda.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 25 Nov 2026 18:00:00 GMT</lastBuildDate>
-    <pubDate>Sun, 06 Dec 2026 08:47:06 GMT</pubDate>
+    <lastBuildDate>Wed, 09 Dec 2026 18:00:00 GMT</lastBuildDate>
+    <pubDate>Wed, 09 Dec 2026 22:09:42 GMT</pubDate>
     <ttl>1800</ttl>
+      <item>
+        <guid isPermaLink="true">https://nicolasfroidure.fr/agenda/desarmons-cnews</guid>
+        <title>Désarmons CNews</title>
+        <description>Rassemblement contre l’accaparement des médias par quelques milliardaires.</description>
+        <link>https://nicolasfroidure.fr/agenda/desarmons-cnews</link>
+        <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
+      </item>
       <item>
         <guid isPermaLink="true">https://nicolasfroidure.fr/agenda/intelligence-artificielle-et-data-centers-comprendre-les-enjeux</guid>
         <title>Intelligence Artificielle et data centers : comprendre les enjeux</title>
