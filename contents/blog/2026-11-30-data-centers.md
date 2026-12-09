@@ -156,3 +156,11 @@ Vous pouvez aussi retrouver ci-dessous la captation audio de la table ronde orga
 [Émission de Radio Scarpe Sensée du 1er décembre 2026 : data-centers et IA quels enjeux ?](https://radioscarpesensee.com/index/wp-content/uploads/audio/PUCE-A-LOREILLE-261207-Enjeux-sanitaires-et-environnementaux-face-aux-19-Data-Center-prevus-en-Hauts-de-France.mp3 "🎧 Écouter l’émission’")
 
 ![Photographie de groupe prise à la fin de la réunion](/public/illustrations/collectif-inter-data-centers-hdf.jpg)
+
+---
+
+## Note rétrospective du 8 décembre 2026
+
+Je me suis rendu au rassemblement devant le conseil régional afin de protester contre la tenue d'une réunion de lobbying en faveur de ces derniers.
+
+[Vidéo de mon intervention](https://www.youtube.com/watch?v=hUjZi_05X4k "📺")

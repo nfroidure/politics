@@ -110,3 +110,9 @@ Mais je l’espère, parmi ces 95 circonscriptions, il n’y aura pas que des ci
 C’est pourquoi je propose que tous les territoires servants soient mis à l’honneur lors des élections présidentielles par les écologistes et que les territoires servants du Nord et du Pas-de-Calais soient priorisés lors des prochaines législatives, de manière à ce que nos luttes s’incarnent là où elles ont le plus de sens.
 
 L’accord en passe d’être validé par le parti avec la France Insoumise prévoit des modalités d’action autonomes pour les écologistes et des mises en valeur qui nous seront propres. C’est un moyen de saisir la balle au bond et de mobiliser l’ensemble des écologistes autour d’une stratégie militante forte et cohérente, tout en réparant une injustice qui dure depuis trop longtemps.
+
+---
+
+## Note rétrospective du 12/09/2026
+
+J'ai été interrogé sur ce moment important du mouvement des Écologistes par Oise Hebdo qui a donné lieu à [la publication de cet article](https://www.oisehebdo.fr/2026/12/03/nord-presidentielle-ecologistes-douaisis-melenchon/).
