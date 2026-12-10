@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/place-aux-enfants.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/grenoble.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/affichage-envision.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/logo-nupes.svg","image"]
@@ -9,9 +10,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/boulodrome-douaisis.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/soutien-ukraine.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/profession-foi-legislatives-2022.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/big-money.jpg","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"8","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"gHARsd2St535bY2qmWRpl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

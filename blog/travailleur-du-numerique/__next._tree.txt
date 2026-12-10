@@ -4,8 +4,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/codeurs.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/stop-effet-de-serre.jpg","image"]
 :HL["https://nicolasfroidure.fr/images/banner.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/collectif-inter-data-centers-hdf.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/there-is-no-cloud-just-other-people-s-computers.png","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"travailleur-du-numerique","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"gHARsd2St535bY2qmWRpl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

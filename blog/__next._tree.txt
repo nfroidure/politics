@@ -1,5 +1,6 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/there-is-no-cloud-just-other-people-s-computers.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/fete-terre-tous-pancarte-inaction-climatique-interdite.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/collectif-inter-data-centers-hdf.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/rassemblement-palestine-douai.jpg","image"]
@@ -9,7 +10,6 @@
 :HL["https://nicolasfroidure.fr/illustrations/big-money.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/municipales-2026-douai-annonce-resultats.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/frederic-chereau-maire-douai-toujours.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/jean-paul-delescaut.jpg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"gHARsd2St535bY2qmWRpl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

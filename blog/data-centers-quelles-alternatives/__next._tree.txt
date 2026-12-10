@@ -1,0 +1,12 @@
+:HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
+:HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
+:HL["https://nicolasfroidure.fr/_next/static/chunks/2waq3t9l1wf0c.css","style"]
+:HL["https://nicolasfroidure.fr/illustrations/there-is-no-cloud-just-other-people-s-computers.png","image"]
+:HL["https://nicolasfroidure.fr/illustrations/distributeur-legumes-automatiques.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/collectif-inter-data-centers-hdf.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/euratech-mise-a-jour-windows.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/farcebook.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"id","t":"d","k":"data-centers-quelles-alternatives","s":["pages"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
+0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

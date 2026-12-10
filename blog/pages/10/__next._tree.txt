@@ -9,9 +9,8 @@
 :HL["https://nicolasfroidure.fr/illustrations/entrepot-goodman-locabris.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/terrain-football-stade-demeny.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/zac-a-vendre.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/terminal-linux.png","image"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"page","t":"d","k":"10","s":[]},"h":96,"c":"$Q4"}]]
 2:[["children",{"s":"pages","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"gHARsd2St535bY2qmWRpl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
