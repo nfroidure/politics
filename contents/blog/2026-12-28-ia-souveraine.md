@@ -99,7 +99,7 @@ La question est plus démocratique que technique : quel cadre, fixé par quelle
 
 Ce qui est certain, c’est que nous ne pouvons pas faire confiance à une IA dont le prompt ne nous est pas connu, comme le démontre la vidéo suivante où je cherche à faire de l’IA un outil d’insertion de contenu promotionnel, l’air de rien, dans une conversation.
 
-![Vidéo de démonstration d’une insertion publicitaire dans un échange avec l’IA](https://www.youtube.com/watch?v=YwD3ipyQ3eE "📺")
+[Vidéo de démonstration d’une insertion publicitaire dans un échange avec l’IA](https://www.youtube.com/watch?v=YwD3ipyQ3eE "📺")
 
 ### L’outillage
 
