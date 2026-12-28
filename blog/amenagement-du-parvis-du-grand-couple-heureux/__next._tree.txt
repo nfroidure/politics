@@ -6,9 +6,9 @@
 :HL["https://nicolasfroidure.fr/illustrations/projet-amenagement-parvis-grand-couple-heureux-plan.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/projet-amenagement-parvis-grand-couple-heureux-mobilier.png","image"]
 :HL["https://nicolasfroidure.fr/illustrations/dechets-en-refus-de-collecte.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/marche-pour-gaza.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/rassemblement-palestine-douai.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/mairie-douai.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"amenagement-du-parvis-du-grand-couple-heureux","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QUG-A5H14Wgt33JjhN_Zc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

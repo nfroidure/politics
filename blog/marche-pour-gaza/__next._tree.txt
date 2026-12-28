@@ -1,10 +1,10 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/0isj02-lif22c.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/3y3ldhm21eue8.css","style"]
 :HL["https://nicolasfroidure.fr/_next/static/chunks/2waq3t9l1wf0c.css","style"]
-:HL["https://nicolasfroidure.fr/illustrations/rassemblement-palestine-douai.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/discours-justice.jpg","image"]
-:HL["https://nicolasfroidure.fr/illustrations/mairie-douai.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/rassemblement-pour-la-paix-septembre-2024-douai-intervention-nicolas-froidure.jpg","image"]
+:HL["https://nicolasfroidure.fr/illustrations/plan-vigipirate-gare-douai.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"marche-pour-gaza","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QUG-A5H14Wgt33JjhN_Zc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

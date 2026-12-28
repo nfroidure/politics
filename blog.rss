@@ -6,9 +6,23 @@
     <description>Découvrez le blog d&apos;un militant écologiste de Douai.</description>
     <link>https://nicolasfroidure.fr/blog</link>
     <atom:link href="https://nicolasfroidure.fr/blog.rss" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 21:50:00 GMT</lastBuildDate>
-    <pubDate>Thu, 10 Dec 2026 21:56:45 GMT</pubDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:00:00 GMT</lastBuildDate>
+    <pubDate>Mon, 28 Dec 2026 13:31:26 GMT</pubDate>
     <ttl>1800</ttl>
+      <item>
+        <guid isPermaLink="true">https://nicolasfroidure.fr/blog/intelligence-artificielle-souveraine-enfumage-ou-realite</guid>
+        <title>Intelligence artificielle souveraine : enfumage ou réalité ?</title>
+        <description>La souveraineté est un des arguments avancés par les partisan·es des data centers, mais qu’en est-il réellement ? Décryptage…</description>
+        <link>https://nicolasfroidure.fr/blog/intelligence-artificielle-souveraine-enfumage-ou-realite</link>
+        <pubDate>Mon, 28 Dec 2026 14:00:00 GMT</pubDate>
+      </item>
+      <item>
+        <guid isPermaLink="true">https://nicolasfroidure.fr/blog/discours-rassemblement-contre-la-loi-permis-de-tuer</guid>
+        <title>Discours : Rassemblement contre la loi « permis de tuer »</title>
+        <description>Texte de mon intervention lors du rassemblement du 23 décembre à Douai pour contre la loi « permis de tuer ».</description>
+        <link>https://nicolasfroidure.fr/blog/discours-rassemblement-contre-la-loi-permis-de-tuer</link>
+        <pubDate>Wed, 23 Dec 2026 16:30:00 GMT</pubDate>
+      </item>
       <item>
         <guid isPermaLink="true">https://nicolasfroidure.fr/blog/data-centers-quelles-alternatives</guid>
         <title>Data centers : quelles alternatives ?</title>

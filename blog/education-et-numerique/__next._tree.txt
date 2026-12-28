@@ -3,8 +3,7 @@
 :HL["https://nicolasfroidure.fr/_next/static/chunks/2waq3t9l1wf0c.css","style"]
 :HL["https://nicolasfroidure.fr/illustrations/codeurs.jpg","image"]
 :HL["https://nicolasfroidure.fr/illustrations/there-is-no-cloud-just-other-people-s-computers.png","image"]
-:HL["https://nicolasfroidure.fr/illustrations/collectif-inter-data-centers-hdf.jpg","image"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"id","t":"d","k":"education-et-numerique","s":["pages"]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"blog","h":96,"c":"$Q2"}]]
-0:{"b":"WvFYRWBCYUIVelgYOqXLJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QUG-A5H14Wgt33JjhN_Zc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
