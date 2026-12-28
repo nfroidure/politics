@@ -4,7 +4,7 @@ description: "Discours prononcé à l’occasion du rassemblement contre l’ext
 date: "2025-03-06T09:19:00.000Z"
 draft: false
 categories:
-  - Douai
+  - Discours
 tags:
   - Justice
   - Extrême droite

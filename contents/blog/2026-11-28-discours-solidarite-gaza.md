@@ -4,7 +4,7 @@ description: "Intervention prononcée lors de la Journée internationale de soli
 date: "2026-11-28T12:30:00.000Z"
 draft: false
 categories:
-  - Douai
+  - Discours
 tags:
   - Palestine
   - Israël

@@ -7,6 +7,7 @@ tags:
   - CGT
   - Liberté syndicale
 categories:
+  - Discours
   - Mobilisations
 illustration:
   url: "/public/illustrations/jean-paul-delescaut.jpg"

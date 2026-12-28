@@ -4,7 +4,7 @@ description: "Texte de mon intervention lors de la marche pour Gaza le 19 juin Ã
 date: "2025-06-18T22:50:00.000Z"
 draft: false
 categories:
-  - Douai
+  - Discours
 tags:
   - Palestine
   - IsraÃ«l
